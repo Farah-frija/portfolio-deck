@@ -1,69 +1,69 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Farah Frija — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@400..700&display=swap" rel="stylesheet">
-<style>html,body{margin:0;height:100%;background:#0a1220;overflow:hidden;font-family:Inter,Arial,sans-serif}
+<style>html,body{margin:0;height:100%;background:#2E0050;overflow:hidden;font-family:Inter,Arial,sans-serif}
 #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
 #stage section{display:none;width:1920px;height:1080px}#stage section.on{display:block}
-#bar{position:fixed;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;justify-content:center;gap:18px;color:#C9D3E6;font-size:15px;background:#0a1220}
-#bar button{background:none;color:#C9D3E6;border:0;padding:4px 14px;font-size:26px;line-height:1;cursor:pointer}
-#bar button:hover{color:#FF9A62}video{background:#000}video.shot{min-width:0;max-width:100%}</style><style>section{box-sizing:border-box;padding:176px 128px 110px;font-family:'Inter',Arial,sans-serif;font-size:34px;line-height:1.35;position:relative;overflow:hidden}
-section.dark{background:#0F1A2E;color:#C9D3E6}
-section.light{background:#F4F1E8;color:#34405A}
+#bar{position:fixed;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;justify-content:center;gap:18px;color:#E6E6FA;font-size:15px;background:#2E0050}
+#bar button{background:none;color:#E6E6FA;border:0;padding:4px 14px;font-size:26px;line-height:1;cursor:pointer}
+#bar button:hover{color:#D8BFD8}video{background:#000}video.shot{min-width:0;max-width:100%}</style><style>section{box-sizing:border-box;padding:176px 128px 110px;font-family:'Inter',Arial,sans-serif;font-size:34px;line-height:1.35;position:relative;overflow:hidden}
+section.dark{background:#4B0082;color:#E6E6FA}
+section.light{background:#F5F5F5;color:#4B0082}
 section h1,section h2,section h3{font-family:'Space Grotesk','Inter',Arial,sans-serif;margin:0;font-weight:700}
-section.dark h1,section.dark h2,section.dark h3{color:#F4F1E8}
-section.light h1,section.light h2,section.light h3{color:#0F1A2E}
+section.dark h1,section.dark h2,section.dark h3{color:#F5F5F5}
+section.light h1,section.light h2,section.light h3{color:#4B0082}
 section h2{font-size:68px;line-height:1.05}
 section h3{font-size:44px;line-height:1.1}
 section p{margin:0}
 
 /* eyebrow, labels */
 .eyebrow{font-size:30px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
-.dark .eyebrow{color:#FF9A62}
-.light .eyebrow{color:#C2410C}
+.dark .eyebrow{color:#D8BFD8}
+.light .eyebrow{color:#A47CBE}
 .sub{font-size:36px;margin:14px 0 0}
 .lab{font-size:26px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:34px 0 12px}
-.dark .lab{color:#8FB4FF}
-.light .lab{color:#2F5BD8}
+.dark .lab{color:#E6E6FA}
+.light .lab{color:#A47CBE}
 
 /* timeline strip on project slides */
 .tl{position:absolute;left:128px;top:44px;width:1664px;display:flex;gap:10px}
 .tp{flex:1;border-top:8px solid;padding-top:10px;font-size:24px;font-weight:600;white-space:nowrap}
-.light .tp{border-color:#CFC8B4;color:#5B657C}
-.light .tp.done{border-color:#8A93A8}
-.light .tp.on{border-color:#C2410C;color:#C2410C;font-weight:700}
-.dark .tp{border-color:#2B3D5F;color:#9AA7C2}
-.dark .tp.done{border-color:#5B6E94}
-.dark .tp.on{border-color:#FF9A62;color:#FF9A62;font-weight:700}
+.light .tp{border-color:#E6E6FA;color:rgba(75,0,130,.7)}
+.light .tp.done{border-color:#D8BFD8}
+.light .tp.on{border-color:#A47CBE;color:#4B0082;font-weight:700}
+.dark .tp{border-color:rgba(216,191,216,.35);color:rgba(230,230,250,.7)}
+.dark .tp.done{border-color:rgba(216,191,216,.6)}
+.dark .tp.on{border-color:#D8BFD8;color:#D8BFD8;font-weight:700}
 
 /* layout */
 .cols{display:flex;gap:64px;margin-top:34px}
 .main{flex:1}
 .pts{margin:0;padding-left:40px}
 .pts li{margin:0 0 20px}
-.pts li::marker{color:#C2410C}
-.dark .pts li::marker{color:#FF9A62}
+.pts li::marker{color:#A47CBE}
+.dark .pts li::marker{color:#D8BFD8}
 .chips{display:flex;flex-wrap:wrap;gap:12px}
 .chips.top{margin-top:22px}
 .chip{font-size:28px;font-weight:600;padding:8px 22px;border-radius:999px;border:2px solid}
-.light .chip{border-color:#0F1A2E;color:#0F1A2E;background:#E9E4D6}
-.dark .chip{border-color:#3A4C70;color:#F4F1E8;background:#17263F}
+.light .chip{border-color:#4B0082;color:#4B0082;background:#E6E6FA}
+.dark .chip{border-color:rgba(216,191,216,.5);color:#F5F5F5;background:rgba(230,230,250,.12)}
 
 /* big stats */
 .stats{display:flex;gap:28px;margin-top:30px}
 .statbox{flex:1;padding:22px 26px;border-radius:20px}
-.light .statbox{background:#E9E4D6}
-.dark .statbox{background:#17263F}
+.light .statbox{background:#E6E6FA}
+.dark .statbox{background:rgba(230,230,250,.12)}
 .statbox .big{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:76px;font-weight:700;line-height:1}
-.light .statbox .big{color:#C2410C}
-.dark .statbox .big{color:#FF9A62}
+.light .statbox .big{color:#A47CBE}
+.dark .statbox .big{color:#D8BFD8}
 .statbox .cap{font-size:28px;line-height:1.25;margin-top:8px}
 
 /* cards */
 .card{padding:30px 34px;border-radius:22px;border:2px solid}
-.light .card{background:#FBFAF5;border-color:#D8D1BC}
-.dark .card{background:#17263F;border-color:#2B3D5F}
+.light .card{background:#FFFFFF;border-color:#D8BFD8}
+.dark .card{background:rgba(230,230,250,.12);border-color:rgba(216,191,216,.35)}
 .card .ct{font-size:44px;line-height:1.1;font-family:'Space Grotesk','Inter',Arial,sans-serif;font-weight:700}
-.light .card .ct{color:#0F1A2E}
-.dark .card .ct{color:#F4F1E8}
+.light .card .ct{color:#4B0082}
+.dark .card .ct{color:#F5F5F5}
 .card .cb{font-size:32px;line-height:1.3;margin-top:12px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:40px}
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;margin-top:40px}
@@ -72,13 +72,13 @@ section p{margin:0}
 .flow{display:flex;flex-direction:column;gap:0}
 .fbox{padding:14px 24px;border-radius:16px;border:2px solid;font-size:30px;line-height:1.2;font-weight:600;text-align:center}
 .fbox .fs{font-size:26px;font-weight:400;line-height:1.2;margin-top:4px}
-.light .fbox{background:#FBFAF5;border-color:#0F1A2E;color:#0F1A2E}
-.light .fbox.hot{background:#C2410C;border-color:#C2410C;color:#FBFAF5}
-.dark .fbox{background:#17263F;border-color:#3A4C70;color:#F4F1E8}
-.dark .fbox.hot{background:#FF9A62;border-color:#FF9A62;color:#0F1A2E}
+.light .fbox{background:#FFFFFF;border-color:#4B0082;color:#4B0082}
+.light .fbox.hot{background:#4B0082;border-color:#4B0082;color:#FFFFFF}
+.dark .fbox{background:rgba(230,230,250,.12);border-color:rgba(216,191,216,.5);color:#F5F5F5}
+.dark .fbox.hot{background:#D8BFD8;border-color:#D8BFD8;color:#4B0082}
 .farrow{text-align:center;font-size:30px;line-height:1.1;padding:4px 0}
-.light .farrow{color:#C2410C}
-.dark .farrow{color:#FF9A62}
+.light .farrow{color:#A47CBE}
+.dark .farrow{color:#D8BFD8}
 
 .flow.tight .fbox{padding:10px 20px;font-size:28px}
 .flow.tight .fs{font-size:24px;margin-top:2px}
@@ -90,27 +90,27 @@ section p{margin:0}
 .hflow{display:flex;align-items:stretch;gap:14px}
 .hflow .fbox{flex:1;display:flex;flex-direction:column;justify-content:center}
 .harrow{display:flex;align-items:center;font-size:40px}
-.light .harrow{color:#C2410C}
+.light .harrow{color:#A47CBE}
 
 /* screenshots */
-.shot{border-radius:16px;box-shadow:0 10px 30px rgba(15,26,46,.25)}
-.dark .shot{box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.shot{border-radius:16px;box-shadow:0 10px 30px rgba(75,0,130,.25)}
+.dark .shot{box-shadow:0 10px 30px rgba(40,0,70,.5)}
 .cap2{font-size:26px;margin-top:10px}
 
 /* timeline overview cards */
 .yr{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:44px;font-weight:700;margin:30px 0 14px}
-.dark .yr{color:#FF9A62}
+.dark .yr{color:#D8BFD8}
 .trow{display:flex;gap:20px}
-.tcard{flex:0 0 316px;box-sizing:border-box;padding:22px 24px;border-radius:20px;background:#17263F;border:2px solid #2B3D5F}
-.tcard .td{font-size:26px;font-weight:700;color:#FF9A62}
-.tcard .tn{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:34px;font-weight:700;line-height:1.1;color:#F4F1E8;margin-top:6px}
+.tcard{flex:0 0 316px;box-sizing:border-box;padding:22px 24px;border-radius:20px;background:rgba(230,230,250,.12);border:2px solid rgba(216,191,216,.35)}
+.tcard .td{font-size:26px;font-weight:700;color:#D8BFD8}
+.tcard .tn{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:34px;font-weight:700;line-height:1.1;color:#F5F5F5;margin-top:6px}
 .tcard .tt{font-size:26px;line-height:1.25;margin-top:8px}
 
 /* table */
 .tbl{width:1664px;border-collapse:collapse;font-size:30px;line-height:1.25;margin-top:30px}
-.tbl th{text-align:left;font-size:28px;letter-spacing:.06em;text-transform:uppercase;padding:14px 20px;background:#0F1A2E;color:#F4F1E8}
-.tbl td{padding:14px 20px;border-bottom:2px solid #D8D1BC;vertical-align:top}
-.tbl td.pj{font-weight:700;color:#0F1A2E;width:300px}
+.tbl th{text-align:left;font-size:28px;letter-spacing:.06em;text-transform:uppercase;padding:14px 20px;background:#4B0082;color:#F5F5F5}
+.tbl td{padding:14px 20px;border-bottom:2px solid #D8BFD8;vertical-align:top}
+.tbl td.pj{font-weight:700;color:#4B0082;width:300px}
 
 /* cover and closing */
 section.cover{display:flex;flex-direction:column;justify-content:center;padding-top:128px}
@@ -119,24 +119,24 @@ section.cover h1{font-size:140px;line-height:1}
 .contact{position:absolute;left:128px;bottom:64px;width:1664px;font-size:28px;display:flex;justify-content:space-between}
 .hero-chips{margin-top:48px}
 section.closing h1{font-size:104px}
-.card .cb b{color:#C2410C}
-.dark .card .cb b{color:#FF9A62}
-.linkcard{padding:30px 36px;border-radius:22px;border:2px solid #2B3D5F;background:#17263F}
+.card .cb b{color:#A47CBE}
+.dark .card .cb b{color:#D8BFD8}
+.linkcard{padding:30px 36px;border-radius:22px;border:2px solid rgba(216,191,216,.35);background:rgba(230,230,250,.12)}
 .linkcard p{font-size:28px;line-height:1.35;margin:0 0 10px}
-.linkcard a{color:#8FB4FF}
+.linkcard a{color:#E6E6FA}
 .bigcontact{font-size:40px;line-height:1.35;margin-top:10px}
-.bigcontact b{color:#FF9A62}
+.bigcontact b{color:#D8BFD8}
 
 .repo{position:absolute;left:128px;bottom:48px;font-size:28px;font-weight:600}
 .tlc{display:flex;margin-top:52px}
 .tcol{flex:1;padding:0 10px 0 0;box-sizing:border-box;display:flex;flex-direction:column}
-.ttag{height:124px;display:flex;align-items:flex-end;padding-bottom:20px;font-size:26px;font-weight:600;line-height:1.2;color:#8FB4FF}
-.mk{border-top:6px solid #3A4C70;position:relative;height:0}
-.mk .dot{position:absolute;left:0;top:-15px;width:24px;height:24px;border-radius:12px;background:#FF9A62}
-.tcol .tdate{font-size:26px;font-weight:700;color:#FF9A62;margin-top:28px}
-.tcol .tname{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:30px;font-weight:700;line-height:1.15;color:#F4F1E8;margin-top:6px}
-.light .repo a{color:#2F5BD8}
-.light .tbl a{color:#2F5BD8}
+.ttag{height:124px;display:flex;align-items:flex-end;padding-bottom:20px;font-size:26px;font-weight:600;line-height:1.2;color:#E6E6FA}
+.mk{border-top:6px solid rgba(216,191,216,.5);position:relative;height:0}
+.mk .dot{position:absolute;left:0;top:-15px;width:24px;height:24px;border-radius:12px;background:#D8BFD8}
+.tcol .tdate{font-size:26px;font-weight:700;color:#D8BFD8;margin-top:28px}
+.tcol .tname{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:30px;font-weight:700;line-height:1.15;color:#F5F5F5;margin-top:6px}
+.light .repo a{color:#4B0082}
+.light .tbl a{color:#4B0082}
 </style></head><body>
 <div id="stage"><section id="cover" class="dark cover" data-transition="fade">
 <p class="eyebrow">Portfolio · software architecture and AI systems</p>
@@ -232,7 +232,7 @@ section.closing h1{font-size:104px}
 </div>
 </div>
 <div style="width:760px">
-<img class="shot" src="media/vet_breed.png" alt="VetWise pet photo page: a hairless cat photo with the AI breed prediction listing sphynx at 98.68% confidence" width="760" height="355" style="object-fit:contain;background:#FBFAF5">
+<img class="shot" src="media/vet_breed.png" alt="VetWise pet photo page: a hairless cat photo with the AI breed prediction listing sphynx at 98.68% confidence" width="760" height="355" style="object-fit:contain;background:#FFFFFF">
 <div style="display:flex;gap:16px;margin-top:16px">
 <img class="shot" src="media/vet_call.png" alt="VetWise video consultation room with a connected participant and call controls" width="372" height="180" style="object-fit:cover;object-position:top">
 <img class="shot" src="media/vet_chat.png" alt="VetWise chat window between a pet owner and a vet with a session countdown" width="372" height="180" style="object-fit:cover;object-position:top">
@@ -286,7 +286,7 @@ section.closing h1{font-size:104px}
 </div>
 </div>
 <div style="width:600px">
-<img class="shot" src="media/realestate_app.png" alt="Streamlit price-prediction form: location, house details, property type and feature checkboxes" width="600" height="540" style="object-fit:cover;object-position:top;background:#FBFAF5">
+<img class="shot" src="media/realestate_app.png" alt="Streamlit price-prediction form: location, house details, property type and feature checkboxes" width="600" height="540" style="object-fit:cover;object-position:top;background:#FFFFFF">
 </div>
 </div>
 <p class="repo" style="left:128px">Code: <a href="https://github.com/Farah-frija/Tunisian-House-pricing-predictor">github.com/Farah-frija/Tunisian-House-pricing-predictor</a></p>
@@ -348,7 +348,7 @@ section.closing h1{font-size:104px}
 
 <section id="weather" class="light" data-transition="fade">
 <div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp done">Tanit</div><div class="tp done">Real estate</div><div class="tp done">EDR</div><div class="tp on">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
-<img src="media/weather_arch.png" alt="Weather data pipeline and seasonal forecast workflow diagram: streaming ingestion, historical and streaming data in HDFS, seasonal forecasting pipeline, system timeline" width="720" height="794" style="position:absolute;left:128px;top:176px;object-fit:contain;background:#FBFAF5;border-radius:16px;box-shadow:0 10px 30px rgba(15,26,46,.25)">
+<img src="media/weather_arch.png" alt="Weather data pipeline and seasonal forecast workflow diagram: streaming ingestion, historical and streaming data in HDFS, seasonal forecasting pipeline, system timeline" width="720" height="794" style="position:absolute;left:128px;top:176px;object-fit:contain;background:#FFFFFF;border-radius:16px;box-shadow:0 10px 30px rgba(75,0,130,.25)">
 <div style="margin-left:776px">
 <p class="eyebrow">May 2026 · Team of 3</p>
 <h2 style="font-size:60px">Real-time weather analytics and seasonal forecasting</h2>
