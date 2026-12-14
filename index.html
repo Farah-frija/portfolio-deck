@@ -1,0 +1,491 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Farah Frija — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<style>html,body{margin:0;height:100%;background:#0a1220;overflow:hidden;font-family:Inter,Arial,sans-serif}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+#stage section{display:none;width:1920px;height:1080px}#stage section.on{display:block}
+#bar{position:fixed;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;justify-content:center;gap:18px;color:#C9D3E6;font-size:15px;background:#0a1220}
+#bar button{background:#1b2a47;color:#F4F1E8;border:0;border-radius:8px;padding:8px 16px;font-size:15px;cursor:pointer}
+#bar button:hover{background:#2F5BD8}video{background:#000}video.shot{min-width:0;max-width:100%}</style><style>section{box-sizing:border-box;padding:176px 128px 110px;font-family:'Inter',Arial,sans-serif;font-size:34px;line-height:1.35;position:relative;overflow:hidden}
+section.dark{background:#0F1A2E;color:#C9D3E6}
+section.light{background:#F4F1E8;color:#34405A}
+section h1,section h2,section h3{font-family:'Space Grotesk','Inter',Arial,sans-serif;margin:0;font-weight:700}
+section.dark h1,section.dark h2,section.dark h3{color:#F4F1E8}
+section.light h1,section.light h2,section.light h3{color:#0F1A2E}
+section h2{font-size:68px;line-height:1.05}
+section h3{font-size:44px;line-height:1.1}
+section p{margin:0}
+
+/* eyebrow, labels */
+.eyebrow{font-size:30px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
+.dark .eyebrow{color:#FF9A62}
+.light .eyebrow{color:#C2410C}
+.sub{font-size:36px;margin:14px 0 0}
+.lab{font-size:26px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:34px 0 12px}
+.dark .lab{color:#8FB4FF}
+.light .lab{color:#2F5BD8}
+
+/* timeline strip on project slides */
+.tl{position:absolute;left:128px;top:44px;width:1664px;display:flex;gap:10px}
+.tp{flex:1;border-top:8px solid;padding-top:10px;font-size:24px;font-weight:600;white-space:nowrap}
+.light .tp{border-color:#CFC8B4;color:#5B657C}
+.light .tp.done{border-color:#8A93A8}
+.light .tp.on{border-color:#C2410C;color:#C2410C;font-weight:700}
+.dark .tp{border-color:#2B3D5F;color:#9AA7C2}
+.dark .tp.done{border-color:#5B6E94}
+.dark .tp.on{border-color:#FF9A62;color:#FF9A62;font-weight:700}
+
+/* layout */
+.cols{display:flex;gap:64px;margin-top:34px}
+.main{flex:1}
+.pts{margin:0;padding-left:40px}
+.pts li{margin:0 0 20px}
+.pts li::marker{color:#C2410C}
+.dark .pts li::marker{color:#FF9A62}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chips.top{margin-top:22px}
+.chip{font-size:28px;font-weight:600;padding:8px 22px;border-radius:999px;border:2px solid}
+.light .chip{border-color:#0F1A2E;color:#0F1A2E;background:#E9E4D6}
+.dark .chip{border-color:#3A4C70;color:#F4F1E8;background:#17263F}
+
+/* big stats */
+.stats{display:flex;gap:28px;margin-top:30px}
+.statbox{flex:1;padding:22px 26px;border-radius:20px}
+.light .statbox{background:#E9E4D6}
+.dark .statbox{background:#17263F}
+.statbox .big{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:76px;font-weight:700;line-height:1}
+.light .statbox .big{color:#C2410C}
+.dark .statbox .big{color:#FF9A62}
+.statbox .cap{font-size:28px;line-height:1.25;margin-top:8px}
+
+/* cards */
+.card{padding:30px 34px;border-radius:22px;border:2px solid}
+.light .card{background:#FBFAF5;border-color:#D8D1BC}
+.dark .card{background:#17263F;border-color:#2B3D5F}
+.card .ct{font-size:44px;line-height:1.1;font-family:'Space Grotesk','Inter',Arial,sans-serif;font-weight:700}
+.light .card .ct{color:#0F1A2E}
+.dark .card .ct{color:#F4F1E8}
+.card .cb{font-size:32px;line-height:1.3;margin-top:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:40px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;margin-top:40px}
+
+/* flow diagrams (vertical) */
+.flow{display:flex;flex-direction:column;gap:0}
+.fbox{padding:14px 24px;border-radius:16px;border:2px solid;font-size:30px;line-height:1.2;font-weight:600;text-align:center}
+.fbox .fs{font-size:26px;font-weight:400;line-height:1.2;margin-top:4px}
+.light .fbox{background:#FBFAF5;border-color:#0F1A2E;color:#0F1A2E}
+.light .fbox.hot{background:#C2410C;border-color:#C2410C;color:#FBFAF5}
+.dark .fbox{background:#17263F;border-color:#3A4C70;color:#F4F1E8}
+.dark .fbox.hot{background:#FF9A62;border-color:#FF9A62;color:#0F1A2E}
+.farrow{text-align:center;font-size:30px;line-height:1.1;padding:4px 0}
+.light .farrow{color:#C2410C}
+.dark .farrow{color:#FF9A62}
+
+.flow.tight .fbox{padding:10px 20px;font-size:28px}
+.flow.tight .fs{font-size:24px;margin-top:2px}
+.flow.tight .farrow{font-size:26px;padding:2px 0}
+.statbox.sm .big{font-size:64px}
+.statbox.sm .cap{font-size:26px}
+
+/* horizontal flow */
+.hflow{display:flex;align-items:stretch;gap:14px}
+.hflow .fbox{flex:1;display:flex;flex-direction:column;justify-content:center}
+.harrow{display:flex;align-items:center;font-size:40px}
+.light .harrow{color:#C2410C}
+
+/* screenshots */
+.shot{border-radius:16px;box-shadow:0 10px 30px rgba(15,26,46,.25)}
+.dark .shot{box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.cap2{font-size:26px;margin-top:10px}
+
+/* timeline overview cards */
+.yr{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:44px;font-weight:700;margin:30px 0 14px}
+.dark .yr{color:#FF9A62}
+.trow{display:flex;gap:20px}
+.tcard{flex:0 0 316px;box-sizing:border-box;padding:22px 24px;border-radius:20px;background:#17263F;border:2px solid #2B3D5F}
+.tcard .td{font-size:26px;font-weight:700;color:#FF9A62}
+.tcard .tn{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:34px;font-weight:700;line-height:1.1;color:#F4F1E8;margin-top:6px}
+.tcard .tt{font-size:26px;line-height:1.25;margin-top:8px}
+
+/* table */
+.tbl{width:1664px;border-collapse:collapse;font-size:30px;line-height:1.25;margin-top:30px}
+.tbl th{text-align:left;font-size:28px;letter-spacing:.06em;text-transform:uppercase;padding:14px 20px;background:#0F1A2E;color:#F4F1E8}
+.tbl td{padding:14px 20px;border-bottom:2px solid #D8D1BC;vertical-align:top}
+.tbl td.pj{font-weight:700;color:#0F1A2E;width:300px}
+
+/* cover and closing */
+section.cover{display:flex;flex-direction:column;justify-content:center;padding-top:128px}
+section.cover h1{font-size:140px;line-height:1}
+.lead{font-size:46px;line-height:1.25;max-width:1400px;margin-top:30px}
+.contact{position:absolute;left:128px;bottom:64px;width:1664px;font-size:28px;display:flex;justify-content:space-between}
+.hero-chips{margin-top:48px}
+section.closing h1{font-size:104px}
+.card .cb b{color:#C2410C}
+.dark .card .cb b{color:#FF9A62}
+.linkcard{padding:30px 36px;border-radius:22px;border:2px solid #2B3D5F;background:#17263F}
+.linkcard p{font-size:28px;line-height:1.35;margin:0 0 10px}
+.linkcard a{color:#8FB4FF}
+.bigcontact{font-size:40px;line-height:1.35;margin-top:10px}
+.bigcontact b{color:#FF9A62}
+
+.repo{position:absolute;left:128px;bottom:48px;font-size:28px;font-weight:600}
+.tlc{display:flex;margin-top:52px}
+.tcol{flex:1;padding:0 10px 0 0;box-sizing:border-box;display:flex;flex-direction:column}
+.ttag{height:124px;display:flex;align-items:flex-end;padding-bottom:20px;font-size:26px;font-weight:600;line-height:1.2;color:#8FB4FF}
+.mk{border-top:6px solid #3A4C70;position:relative;height:0}
+.mk .dot{position:absolute;left:0;top:-15px;width:24px;height:24px;border-radius:12px;background:#FF9A62}
+.tcol .tdate{font-size:26px;font-weight:700;color:#FF9A62;margin-top:28px}
+.tcol .tname{font-family:'Space Grotesk','Inter',Arial,sans-serif;font-size:30px;font-weight:700;line-height:1.15;color:#F4F1E8;margin-top:6px}
+.light .repo a{color:#2F5BD8}
+.light .tbl a{color:#2F5BD8}
+</style></head><body>
+<div id="stage"><section id="cover" class="dark cover" data-transition="fade">
+<p class="eyebrow">Portfolio · software architecture and AI systems</p>
+<h1>Farah Frija</h1>
+<p class="lead">I design how systems are structured, how they talk to each other, and how they behave when things go wrong.</p>
+<div class="chips hero-chips">
+<div class="chip">Architecture</div>
+<div class="chip">Communication between systems</div>
+<div class="chip">System design</div>
+<div class="chip">Non-functional requirements</div>
+<div class="chip">Efficient use of AI tools</div>
+</div>
+<div class="contact"><p>farah.frija@insat.ucar.tn</p><p>linkedin.com/in/farah-frija-0488bb238/</p><p>github.com/Farah-frija</p></div>
+
+</section>
+
+<section id="focus" class="light" data-transition="fade">
+<p class="eyebrow">Where I add value</p>
+<h2>My focus: how systems are built, connected and kept reliable</h2>
+<div class="grid2">
+<div class="card"><p class="ct">Architecture</p><p class="cb">Hexagonal, Clean, Lambda, Medallion, event-driven: the structure that fits the problem.</p></div>
+<div class="card"><p class="ct">Communication between systems</p><p class="cb">REST APIs, Kafka streams, Redis queues and event-driven pipelines.</p></div>
+<div class="card"><p class="ct">System design</p><p class="cb">From the first diagram to a deployed, working system, guided by metrics and trade-offs.</p></div>
+<div class="card"><p class="ct">Non-functional requirements</p><p class="cb">Fault tolerance, idempotent ingestion, latency and measured retrieval quality.</p></div>
+</div>
+
+</section>
+
+<section id="projects" class="dark" data-transition="fade">
+<p class="eyebrow">What comes next</p>
+<h2>Nearly two years of projects, in order</h2>
+<p class="sub" style="max-width:1500px">Web development, machine learning and deep learning, graph correlation, agentic security, big data and RAG, in the order I built them.</p>
+<div class="tlc">
+<div class="tcol"><p class="ttag">Web development</p><div class="mk"><div class="dot"></div></div><p class="tdate">Jan 2025</p><p class="tname">Social media API</p></div>
+<div class="tcol"><p class="ttag">Deep learning · web</p><div class="mk"><div class="dot"></div></div><p class="tdate">May 2025</p><p class="tname">VetWise platform</p></div>
+<div class="tcol"><p class="ttag">LLMs· vector search. Transformers</p><div class="mk"><div class="dot"></div></div><p class="tdate">Jun 2025</p><p class="tname">AI fact-checking</p></div>
+<div class="tcol"><p class="ttag">Machine learning</p><div class="mk"><div class="dot"></div></div><p class="tdate">Feb 2026</p><p class="tname">Real-estate prices</p></div>
+<div class="tcol"><p class="ttag">Graph correlation · agentic security</p><div class="mk"><div class="dot"></div></div><p class="tdate">Apr 2026</p><p class="tname">AI-augmented EDR</p></div>
+<div class="tcol"><p class="ttag">Big data</p><div class="mk"><div class="dot"></div></div><p class="tdate">May 2026</p><p class="tname">Weather analytics</p></div>
+<div class="tcol"><p class="ttag">Graph · RAG</p><div class="mk"><div class="dot"></div></div><p class="tdate">Jun 2026</p><p class="tname">Legal GraphRAG</p></div>
+<div class="tcol"><p class="ttag">RAG · NLP</p><div class="mk"><div class="dot"></div></div><p class="tdate">Jul 2026</p><p class="tname">Sofrecom internship</p></div>
+</div>
+<p class="lab" style="margin-top:34px">For each project we will introduce</p>
+<div style="display:flex;gap:64px">
+<ul class="pts" style="font-size:32px;width:700px"><li>The technologies used</li><li>My personal contribution</li></ul>
+<ul class="pts" style="font-size:32px;width:800px"><li>The results achieved</li><li>The GitHub link, and a demo where there is one</li></ul>
+</div>
+
+</section>
+
+<section id="net" class="light" data-transition="fade">
+<div class="tl"><div class="tp on">.NET API</div><div class="tp">VetWise</div><div class="tp">Tanit</div><div class="tp">Real estate</div><div class="tp">EDR</div><div class="tp">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<p class="eyebrow">January 2025 · Open-source on GitHub</p>
+<h2>Social media API on Clean Architecture</h2>
+<div class="chips top"><div class="chip">ASP.NET Core 8</div><div class="chip">PostgreSQL</div><div class="chip">EF Core 9</div><div class="chip">JWT</div><div class="chip">Facebook OAuth</div><div class="chip">Docker</div><div class="chip">Swagger</div></div>
+<div class="cols">
+<div class="main" style="width:1000px;flex:none">
+<ul class="pts" style="margin-top:0">
+<li>Clean Architecture: dependencies point inward, from Web API to Domain.</li>
+<li>Authentication with ASP.NET Core Identity: JWT login and Facebook OAuth.</li>
+<li>Follow system and private or group chat rooms over REST, with a SignalR hub ready for real-time.</li>
+</ul>
+</div>
+<div class="flow" style="width:600px">
+<div class="fbox">Web API<p class="fs">Controllers · JWT · Swagger</p></div>
+<p class="farrow">↓</p>
+<div class="fbox">Infrastructure<p class="fs">EF Core · repositories · Identity</p></div>
+<p class="farrow">↓</p>
+<div class="fbox">Application<p class="fs">Services · DTOs · AutoMapper</p></div>
+<p class="farrow">↓</p>
+<div class="fbox hot">Domain<p class="fs">Entities · repository interfaces</p></div>
+</div>
+</div>
+<p class="repo" style="left:128px">Code: <a href="https://github.com/Farah-frija/SocialMedia-.Net-App">github.com/Farah-frija/SocialMedia-.Net-App</a></p>
+
+</section>
+
+<section id="vetwise" class="light" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp on">VetWise</div><div class="tp">Tanit</div><div class="tp">Real estate</div><div class="tp">EDR</div><div class="tp">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<p class="eyebrow">May – June 2025 · Academic project</p>
+<h2>VetWise: veterinary appointment platform</h2>
+<div class="chips top"><div class="chip">VGG16</div><div class="chip">Transfer learning</div><div class="chip">FastAPI</div><div class="chip">React</div><div class="chip">Agora SDK</div><div class="chip">Kaggle datasets</div></div>
+<div class="cols">
+<div class="main" style="width:840px;flex:none">
+<ul class="pts" style="margin-top:0">
+<li>AI species prediction: VGG16 transfer learning and fine-tuning, deployed with FastAPI.</li>
+<li>Live video consultations between owners and vets with the Agora SDK, plus the React chat interface.</li>
+<li>Backend workflow: payment validation, chat activation, then video session.</li>
+</ul>
+<div class="stats">
+<div class="statbox"><p class="big">96.19%</p><p class="cap">species accuracy</p></div>
+<div class="statbox"><p class="big">28</p><p class="cap">species classes, custom dataset</p></div>
+</div>
+</div>
+<div style="width:760px">
+<img class="shot" src="media/vet_breed.png" alt="VetWise pet photo page: a hairless cat photo with the AI breed prediction listing sphynx at 98.68% confidence" width="760" height="355" style="object-fit:contain;background:#FBFAF5">
+<div style="display:flex;gap:16px;margin-top:16px">
+<img class="shot" src="media/vet_call.png" alt="VetWise video consultation room with a connected participant and call controls" width="372" height="180" style="object-fit:cover;object-position:top">
+<img class="shot" src="media/vet_chat.png" alt="VetWise chat window between a pet owner and a vet with a session countdown" width="372" height="180" style="object-fit:cover;object-position:top">
+</div>
+</div>
+</div>
+<p class="repo">Code: <a href="https://github.com/Farah-frija/VetWise_App">github.com/Farah-frija/VetWise_App</a></p>
+
+</section>
+
+<section id="tanit" class="light" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp on">Tanit</div><div class="tp">Real estate</div><div class="tp">EDR</div><div class="tp">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<p class="eyebrow">June – July 2025 · AI Engineer Intern, Tanit Web</p>
+<h2>AI fact-checking system for news claims</h2>
+<div class="chips top"><div class="chip">LLM reasoning</div><div class="chip">Qdrant</div><div class="chip">Cosine similarity</div><div class="chip">Vector search</div></div>
+<div class="cols" style="flex-direction:column;gap:0">
+<ul class="pts" style="margin-top:0">
+<li>Built a system that classifies news claims as True, Fake or Neutral.</li>
+<li>Combined LLM reasoning with cosine-similarity search over a Qdrant vector database.</li>
+</ul>
+<p class="lab">How the pieces fit</p>
+<div class="hflow" style="font-size:36px">
+<div class="fbox" style="padding:40px 24px;font-size:36px">News claim<p class="fs">input text</p></div>
+<div class="harrow">→</div>
+<div class="fbox" style="padding:40px 24px;font-size:36px">Similarity search<p class="fs">cosine, Qdrant vector DB</p></div>
+<div class="harrow">→</div>
+<div class="fbox" style="padding:40px 24px;font-size:36px">LLM reasoning<p class="fs">decides the label</p></div>
+<div class="harrow">→</div>
+<div class="fbox hot" style="padding:40px 24px;font-size:36px">Verdict<p class="fs">True · Fake · Neutral</p></div>
+</div>
+</div>
+<div class="chip" id="938afad2" style="position:absolute;width:236px;height:57px;box-sizing:border-box;top:322px;left:1082px">Transformers</div>
+
+</section>
+
+<section id="realestate" class="light" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp done">Tanit</div><div class="tp on">Real estate</div><div class="tp">EDR</div><div class="tp">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<p class="eyebrow">February 2026 · Team of 4</p>
+<h2>Tunisian real-estate price prediction</h2>
+<div class="chips top"><div class="chip">Web scraping</div><div class="chip">LLM enrichment</div><div class="chip">OpenStreetMap</div><div class="chip">CatBoost</div><div class="chip">Streamlit</div></div>
+<div class="cols">
+<div class="main" style="width:1000px;flex:none">
+<ul class="pts" style="margin-top:0">
+<li>Scraped about 3,710 property listings.</li>
+<li>Enriched them with LLM-extracted attributes and OpenStreetMap features.</li>
+<li>Trained a CatBoost model and deployed it as a Streamlit web app.</li>
+</ul>
+<div class="stats">
+<div class="statbox"><p class="big">0.83</p><p class="cap">R² on the price model</p></div>
+<div class="statbox"><p class="big">~3,710</p><p class="cap">listings scraped</p></div>
+</div>
+</div>
+<div style="width:600px">
+<img class="shot" src="media/realestate_app.png" alt="Streamlit price-prediction form: location, house details, property type and feature checkboxes" width="600" height="540" style="object-fit:cover;object-position:top;background:#FBFAF5">
+</div>
+</div>
+<p class="repo" style="left:128px">Code: <a href="https://github.com/Farah-frija/Tunisian-House-pricing-predictor">github.com/Farah-frija/Tunisian-House-pricing-predictor</a></p>
+
+</section>
+
+<section id="edr" class="light" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp done">Tanit</div><div class="tp done">Real estate</div><div class="tp on">EDR</div><div class="tp">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<p class="eyebrow">April – June 2026 · Team of 3</p>
+<h2>AI-augmented endpoint detection and response</h2>
+<div class="chips top"><div class="chip">Sysmon</div><div class="chip">Memgraph</div><div class="chip">Sigma rules</div><div class="chip">LLM agents</div><div class="chip">Redis</div><div class="chip">Multi-threaded</div></div>
+<div class="cols">
+<div class="main" style="width:1040px;flex:none">
+<ul class="pts" style="margin-top:0">
+<li>Graph-based, multi-threaded EDR connected to the Windows driver.</li>
+<li>Sysmon events correlated into a Threat Graph; autonomous agents handle containment.</li>
+<li>Optimized Memgraph ingestion with micro-batching.</li>
+</ul>
+<div class="stats">
+<div class="statbox sm"><p class="big">100%</p><p class="cap">detection coverage on 21 APT28 techniques</p></div>
+<div class="statbox sm"><p class="big">&lt; 1 s</p><p class="cap">ingestion latency, down from about 15 min</p></div>
+<div class="statbox sm"><p class="big">46 s</p><p class="cap">average end-to-end detection time</p></div>
+</div>
+</div>
+<div class="flow tight" style="width:560px">
+<div class="fbox">Sysmon events<p class="fs">live or replayed</p></div>
+<p class="farrow">↓</p>
+<div class="fbox">Ingestion and detection<p class="fs">hash check · Sigma rules</p></div>
+<p class="farrow">↓</p>
+<div class="fbox">Memgraph threat graph<p class="fs">batched writes</p></div>
+<p class="farrow">↓</p>
+<div class="fbox">Threat Analyst<p class="fs">LLM agent, every 30 s</p></div>
+<p class="farrow">↓</p>
+<div class="fbox hot">Action Executor<p class="fs">containment actions</p></div>
+</div>
+</div>
+<p class="repo" style="left:128px">Code: <a href="https://github.com/ReemaZa/EDR-Sysmon-PFA">github.com/ReemaZa/EDR-Sysmon-PFA</a></p>
+
+</section>
+
+<section id="edr-demo" class="dark" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp done">Tanit</div><div class="tp done">Real estate</div><div class="tp on">EDR</div><div class="tp">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<p class="eyebrow">EDR · demo</p>
+<h2>The console, from alerts to the threat graph</h2>
+<div class="cols" style="margin-top:26px">
+<video controls preload="metadata" playsinline class="shot" poster="media/edr_still.jpg" src="media/edr_demo.mp4" width="1262" height="600" style="object-fit:cover"></video>
+<div style="width:350px">
+<p class="lab" style="margin-top:0">In the clip</p>
+<ul class="pts" style="font-size:30px">
+<li>Alerts by severity</li>
+<li>Actions taken: quarantine, block, revoke</li>
+<li>IOC blacklists</li>
+<li>Memgraph graph schema</li>
+</ul>
+</div>
+</div>
+
+</section>
+
+<section id="weather" class="light" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp done">Tanit</div><div class="tp done">Real estate</div><div class="tp done">EDR</div><div class="tp on">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<img src="media/weather_arch.png" alt="Weather data pipeline and seasonal forecast workflow diagram: streaming ingestion, historical and streaming data in HDFS, seasonal forecasting pipeline, system timeline" width="720" height="794" style="position:absolute;left:128px;top:176px;object-fit:contain;background:#FBFAF5;border-radius:16px;box-shadow:0 10px 30px rgba(15,26,46,.25)">
+<div style="margin-left:776px">
+<p class="eyebrow">May 2026 · Team of 3</p>
+<h2 style="font-size:60px">Real-time weather analytics and seasonal forecasting</h2>
+<div class="chips top"><div class="chip">Kafka</div><div class="chip">Spark</div><div class="chip">Hadoop YARN</div><div class="chip">HDFS</div><div class="chip">Airflow</div><div class="chip">PostgreSQL</div><div class="chip">Docker</div><div class="chip">Streamlit</div></div>
+<ul class="pts" style="margin-top:30px">
+<li>Containerized Lambda architecture: Kafka into Spark Structured Streaming, 30-second micro-batches on Hadoop YARN.</li>
+<li>HDFS Silver Layer for history, PostgreSQL for low-latency dashboard queries.</li>
+<li>Airflow retrains the seasonal ML models every 3 months on historical plus streamed data.</li>
+</ul>
+</div>
+<p class="repo" style="left:904px">Code: <a href="https://github.com/ReemaZa/big-data-project">github.com/ReemaZa/big-data-project</a></p>
+
+</section>
+
+<section id="weather-demo" class="dark" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp done">Tanit</div><div class="tp done">Real estate</div><div class="tp done">EDR</div><div class="tp on">Weather</div><div class="tp">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<p class="eyebrow">Weather analytics · demo</p>
+<h2>Live dashboard and seasonal forecast dashboard</h2>
+<div class="cols" style="margin-top:26px">
+<video controls preload="metadata" playsinline class="shot" poster="media/weather_still.jpg" src="media/weather_demo.mp4" width="1067" height="600" style="object-fit:cover;width:1035px;height:582px;transform:translate(32px, 0);box-sizing:border-box;flex:0 0 auto"></video>
+<div style="width:550px">
+<div class="statbox sm" style="flex:none"><p class="big">0.49 °C</p><p class="cap">average RMSE, summer 2026 forecast run (RandomForest)</p></div>
+<ul class="pts" style="font-size:30px;margin-top:26px">
+<li>Live view: heat index, wind chill, thermal comfort</li>
+<li>Forecast view: accuracy per station, actual vs forecast</li>
+</ul>
+</div>
+</div>
+
+</section>
+
+<section id="graphrag" class="light" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp done">Tanit</div><div class="tp done">Real estate</div><div class="tp done">EDR</div><div class="tp done">Weather</div><div class="tp on">GraphRAG</div><div class="tp">Sofrecom</div></div>
+<p class="eyebrow">June 2026 · Arabic and English legal documents</p>
+<h2>GraphRAG pipeline for Omani legal texts</h2>
+<div class="chips top"><div class="chip">Memgraph</div><div class="chip">Redis</div><div class="chip">Playwright</div><div class="chip">Gemini</div><div class="chip">Louvain</div><div class="chip">Cross-encoder reranking</div></div>
+<div class="cols">
+<div class="main" style="width:1000px;flex:none">
+<ul class="pts" style="margin-top:0">
+<li>Fault-tolerant, resumable workers connected by Redis queues and idempotent ingestion into Memgraph.</li>
+<li>LLM topic extraction, Louvain communities and BM25 indexes for Arabic and English.</li>
+<li>Hybrid search with cross-encoder reranking and cited LLM answers.</li>
+</ul>
+<div class="stats">
+<div class="statbox sm"><p class="big">6</p><p class="cap">independent, restartable workers</p></div>
+<div class="statbox sm"><p class="big">14 pages</p><p class="cap">architecture report written</p></div>
+</div>
+</div>
+<div class="flow tight" style="width:600px">
+<div class="fbox">Crawler<p class="fs">qanoon.om pages to Markdown</p></div>
+<p class="farrow">↓</p>
+<div class="fbox">Redis queue<p class="fs">checkpoints · idempotent ingestion</p></div>
+<p class="farrow">↓</p>
+<div class="fbox">Memgraph knowledge graph<p class="fs">documents · chunks · topics</p></div>
+<p class="farrow">↓</p>
+<div class="fbox">Hybrid search<p class="fs">dense + BM25 + topics, reranked</p></div>
+<p class="farrow">↓</p>
+<div class="fbox hot">Cited LLM answer</div>
+</div>
+</div>
+<p class="repo" style="left:128px">Code: <a href="https://github.com/Farah-frija/LEGAL-GRAPHRAG-PIPELINE">github.com/Farah-frija/LEGAL-GRAPHRAG-PIPELINE</a></p>
+
+</section>
+
+<section id="sofrecom" class="light" data-transition="fade">
+<div class="tl"><div class="tp done">.NET API</div><div class="tp done">VetWise</div><div class="tp done">Tanit</div><div class="tp done">Real estate</div><div class="tp done">EDR</div><div class="tp done">Weather</div><div class="tp done">GraphRAG</div><div class="tp on">Sofrecom</div></div>
+<p class="eyebrow">July – August 2026 · AI Engineer Intern, Sofrecom</p>
+<h2>RAG on a hexagonal architecture, plus an NL-to-config PoC</h2>
+<div class="chips top"><div class="chip">FastAPI</div><div class="chip">LangGraph</div><div class="chip">spaCy</div><div class="chip">Fuzzy matching</div><div class="chip">Hexagonal architecture</div><div class="chip">Advanced RAG</div></div>
+<div class="cols">
+<div class="main" style="width:1000px;flex:none">
+<ul class="pts" style="margin-top:0">
+<li>PoC turning natural-language targeting instructions into structured configurations, behind a FastAPI backend integrated with the existing system.</li>
+<li>Advanced RAG for technical manuals: layout parsing, ToC extraction with LangGraph, contextual chunking.</li>
+<li>Tuned chunking, top-k and fusion on 85 questions with precision, recall and MRR.</li>
+</ul>
+<div class="stats">
+<div class="statbox sm"><p class="big">&gt; 0.7</p><p class="cap">recall under a fixed token budget per query</p></div>
+<div class="statbox sm"><p class="big">85</p><p class="cap">evaluation questions</p></div>
+</div>
+</div>
+<div class="flow tight" style="width:600px">
+<div class="fbox">Inbound adapters<p class="fs">API · parsing entry points</p></div>
+<p class="farrow">↕</p>
+<div class="fbox">Ports<p class="fs">interfaces owned by the core</p></div>
+<p class="farrow">↕</p>
+<div class="fbox hot">Core: RAG pipeline<p class="fs">independent of any tool</p></div>
+<p class="farrow">↕</p>
+<div class="fbox">Ports</div>
+<p class="farrow">↕</p>
+<div class="fbox">Outbound adapters<p class="fs">stores · models · services</p></div>
+</div>
+</div>
+
+</section>
+
+<section id="expertise" class="light" data-transition="fade">
+<p class="eyebrow">Technical expertise</p>
+<h2>Where my hands-on experience is strongest</h2>
+<div class="grid2" style="margin-top:34px;gap:28px">
+<div class="card"><p class="ct">Architecture and design</p><p class="cb" style="font-size:34px">Hexagonal, Clean, Lambda, Medallion · event-driven pipelines · graph data modeling</p></div>
+<div class="card"><p class="ct">Backend and integration</p><p class="cb" style="font-size:34px">Python · FastAPI · ASP.NET Core 8 · React · REST · JWT and OAuth · Docker · Kubernetes</p></div>
+<div class="card"><p class="ct">Data and streaming</p><p class="cb" style="font-size:34px">Kafka · Spark · Hadoop, YARN, HDFS · Airflow · PostgreSQL · Memgraph · Qdrant · Redis</p></div>
+<div class="card"><p class="ct">AI and machine learning</p><p class="cb" style="font-size:34px">LLMs and agents · RAG and GraphRAG · hybrid search · LangChain, LangGraph · deep learning · CatBoost</p></div>
+</div>
+<p style="font-size:28px;margin-top:26px"><b>Also:</b> top-5 hackathon finalist (team of 3), 4th place in the Problem-Solving Competition 2025 with 11 of 14 challenges solved · DeepLearning.AI, KodeKloud (Docker) and Hugging Face (AI Agents) certifications.</p>
+
+</section>
+
+<section id="closing" class="dark cover closing" data-transition="fade">
+<p class="eyebrow">Let’s talk</p>
+<h1>Systems that are structured, connected and reliable.</h1>
+<div style="display:flex;gap:64px;margin-top:44px;align-items:flex-start">
+<div style="width:820px">
+<p class="bigcontact"><b>Email</b> farah.frija@insat.ucar.tn</p>
+<p class="bigcontact"><b>LinkedIn</b> linkedin.com/in/farah-frija-0488bb238/</p>
+<p class="bigcontact"><b>GitHub</b> github.com/Farah-frija</p>
+</div>
+<div class="linkcard" style="width:780px">
+<p class="eyebrow" style="font-size:26px;margin-bottom:14px">Code on GitHub</p>
+<p><a href="https://github.com/Farah-frija/SocialMedia-.Net-App">Farah-frija/SocialMedia-.Net-App</a></p>
+<p><a href="https://github.com/Farah-frija/VetWise_App">Farah-frija/VetWise_App</a></p>
+<p><a href="https://github.com/Farah-frija/Tunisian-House-pricing-predictor">Farah-frija/Tunisian-House-pricing-predictor</a></p>
+<p><a href="https://github.com/Farah-frija/LEGAL-GRAPHRAG-PIPELINE">Farah-frija/LEGAL-GRAPHRAG-PIPELINE</a></p>
+<p><a href="https://github.com/ReemaZa/EDR-Sysmon-PFA">ReemaZa/EDR-Sysmon-PFA</a></p>
+<p><a href="https://github.com/ReemaZa/big-data-project">ReemaZa/big-data-project</a></p>
+</div>
+</div>
+
+</section>
+</div>
+<div id="bar"><button id="p">&larr; Previous</button><span id="c"></span><button id="n">Next &rarr;</button></div>
+<script>
+var s=[].slice.call(document.querySelectorAll('#stage section')),i=0,st=document.getElementById('stage');
+function fit(){var k=Math.min(innerWidth/1920,(innerHeight-44)/1080);st.style.transform='scale('+k+')';st.style.left=((innerWidth-1920*k)/2)+'px';st.style.top=((innerHeight-44-1080*k)/2)+'px'}
+function go(n){s[i].querySelectorAll('video').forEach(function(v){v.pause()});i=Math.max(0,Math.min(s.length-1,n));s.forEach(function(e,j){e.classList.toggle('on',j==i)});document.getElementById('c').textContent=(i+1)+' / '+s.length;history.replaceState(null,'','#'+(i+1))}
+document.getElementById('p').onclick=function(){go(i-1)};document.getElementById('n').onclick=function(){go(i+1)};
+addEventListener('keydown',function(e){if(e.key=='ArrowRight'||e.key=='PageDown')go(i+1);if(e.key=='ArrowLeft'||e.key=='PageUp')go(i-1)});
+addEventListener('resize',fit);fit();go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>
