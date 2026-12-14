@@ -152,6 +152,15 @@ section > *:nth-child(5){animation-delay:.36s}
 section > *:nth-child(6){animation-delay:.46s}
 section > *:nth-child(n+7){animation-delay:.56s}
 @media (prefers-reduced-motion:reduce){section > *{animation:none}}
+/* journey timeline on the projects overview slide */
+.jt{display:grid;grid-template-columns:repeat(8,208px);grid-template-rows:196px 92px 196px;margin-top:30px}
+.jaxis{grid-column:1/-1;grid-row:2;align-self:center;height:6px;border-radius:3px;background:rgba(216,191,216,.5)}
+.jnode{align-self:center;justify-self:center;width:56px;height:56px;border-radius:50%;background:#D8BFD8;box-shadow:0 0 0 9px rgba(216,191,216,.22);display:flex;align-items:center;justify-content:center}
+.jnode p{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:30px;color:#4B0082;line-height:1}
+.jc{margin-right:20px;box-sizing:border-box;padding:16px 22px;border-radius:20px;border:2px solid rgba(216,191,216,.38);background:rgba(230,230,250,.12)}
+.jc .jd{font-size:26px;font-weight:700;color:#D8BFD8;letter-spacing:.04em;text-transform:uppercase}
+.jc .jn{font-family:'Fraunces',Georgia,serif;font-size:36px;font-weight:700;line-height:1.1;color:#F5F5F5;margin-top:6px}
+.jc .jtag{font-size:26px;line-height:1.2;color:#E6E6FA;margin-top:8px}
 </style></head><body>
 <div id="stage"><section id="cover" class="dark cover" data-transition="fade">
 <p class="eyebrow">Portfolio · software architecture and AI systems</p>
@@ -183,22 +192,27 @@ section > *:nth-child(n+7){animation-delay:.56s}
 <section id="projects" class="dark" data-transition="fade">
 <p class="eyebrow">What comes next</p>
 <h2>Nearly two years of projects, in order</h2>
-<p class="sub" style="max-width:1500px">Web development, machine learning and deep learning, graph correlation, agentic security, big data and RAG, in the order I built them.</p>
-<div class="tlc">
-<div class="tcol"><p class="ttag">Web development</p><div class="mk"><div class="dot"></div></div><p class="tdate">Jan 2025</p><p class="tname">Social media API</p></div>
-<div class="tcol"><p class="ttag">Deep learning · web</p><div class="mk"><div class="dot"></div></div><p class="tdate">May 2025</p><p class="tname">VetWise platform</p></div>
-<div class="tcol"><p class="ttag">LLMs· vector search. Transformers</p><div class="mk"><div class="dot"></div></div><p class="tdate">Jun 2025</p><p class="tname">AI fact-checking</p></div>
-<div class="tcol"><p class="ttag">Machine learning</p><div class="mk"><div class="dot"></div></div><p class="tdate">Feb 2026</p><p class="tname">Real-estate prices</p></div>
-<div class="tcol"><p class="ttag">Graph correlation · agentic security</p><div class="mk"><div class="dot"></div></div><p class="tdate">Apr 2026</p><p class="tname">AI-augmented EDR</p></div>
-<div class="tcol"><p class="ttag">Big data</p><div class="mk"><div class="dot"></div></div><p class="tdate">May 2026</p><p class="tname">Weather analytics</p></div>
-<div class="tcol"><p class="ttag">Graph · RAG</p><div class="mk"><div class="dot"></div></div><p class="tdate">Jun 2026</p><p class="tname">Legal GraphRAG</p></div>
-<div class="tcol"><p class="ttag">RAG · NLP</p><div class="mk"><div class="dot"></div></div><p class="tdate">Jul 2026</p><p class="tname">Sofrecom internship</p></div>
+<div class="jt">
+<div class="jaxis"></div>
+<div class="jnode" style="grid-column:1;grid-row:2"><p>1</p></div>
+<div class="jnode" style="grid-column:2;grid-row:2"><p>2</p></div>
+<div class="jnode" style="grid-column:3;grid-row:2"><p>3</p></div>
+<div class="jnode" style="grid-column:4;grid-row:2"><p>4</p></div>
+<div class="jnode" style="grid-column:5;grid-row:2"><p>5</p></div>
+<div class="jnode" style="grid-column:6;grid-row:2"><p>6</p></div>
+<div class="jnode" style="grid-column:7;grid-row:2"><p>7</p></div>
+<div class="jnode" style="grid-column:8;grid-row:2"><p>8</p></div>
+<div class="jc" style="grid-column:1/span 2;grid-row:1"><p class="jd">1 · Jan 2025</p><p class="jn">Social media API</p><p class="jtag">Web development</p></div>
+<div class="jc" style="grid-column:1/span 2;grid-row:3"><p class="jd">2 · May 2025</p><p class="jn">VetWise platform</p><p class="jtag">Deep learning · web</p></div>
+<div class="jc" style="grid-column:3/span 2;grid-row:1"><p class="jd">3 · Jun 2025</p><p class="jn">AI fact-checking</p><p class="jtag">LLMs · vector search · transformers</p></div>
+<div class="jc" style="grid-column:3/span 2;grid-row:3"><p class="jd">4 · Feb 2026</p><p class="jn">Real-estate prices</p><p class="jtag">Machine learning</p></div>
+<div class="jc" style="grid-column:5/span 2;grid-row:1"><p class="jd">5 · Apr 2026</p><p class="jn">AI-augmented EDR</p><p class="jtag">Graph correlation · agentic security</p></div>
+<div class="jc" style="grid-column:5/span 2;grid-row:3"><p class="jd">6 · May 2026</p><p class="jn">Weather analytics</p><p class="jtag">Big data</p></div>
+<div class="jc" style="grid-column:7/span 2;grid-row:1"><p class="jd">7 · Jun 2026</p><p class="jn">Legal GraphRAG</p><p class="jtag">Graph · RAG</p></div>
+<div class="jc" style="grid-column:7/span 2;grid-row:3"><p class="jd">8 · Jul 2026</p><p class="jn">Sofrecom internship</p><p class="jtag">RAG · NLP</p></div>
 </div>
-<p class="lab" style="margin-top:34px">For each project we will introduce</p>
-<div style="display:flex;gap:64px">
-<ul class="pts" style="font-size:32px;width:700px"><li>The technologies used</li><li>My personal contribution</li></ul>
-<ul class="pts" style="font-size:32px;width:800px"><li>The results achieved</li><li>The GitHub link, and a demo where there is one</li></ul>
-</div>
+<p class="lab" style="margin-top:30px">For each project we will introduce</p>
+<div class="chips"><div class="chip">The technologies used</div><div class="chip">My personal contribution</div><div class="chip">The results achieved</div><div class="chip">The GitHub link, and a demo</div></div>
 
 </section>
 
