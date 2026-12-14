@@ -4,8 +4,8 @@
 #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
 #stage section{display:none;width:1920px;height:1080px}#stage section.on{display:block}
 #bar{position:fixed;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;justify-content:center;gap:18px;color:#C9D3E6;font-size:15px;background:#0a1220}
-#bar button{background:#1b2a47;color:#F4F1E8;border:0;border-radius:8px;padding:8px 16px;font-size:15px;cursor:pointer}
-#bar button:hover{background:#2F5BD8}video{background:#000}video.shot{min-width:0;max-width:100%}</style><style>section{box-sizing:border-box;padding:176px 128px 110px;font-family:'Inter',Arial,sans-serif;font-size:34px;line-height:1.35;position:relative;overflow:hidden}
+#bar button{background:none;color:#C9D3E6;border:0;padding:4px 14px;font-size:26px;line-height:1;cursor:pointer}
+#bar button:hover{color:#FF9A62}video{background:#000}video.shot{min-width:0;max-width:100%}</style><style>section{box-sizing:border-box;padding:176px 128px 110px;font-family:'Inter',Arial,sans-serif;font-size:34px;line-height:1.35;position:relative;overflow:hidden}
 section.dark{background:#0F1A2E;color:#C9D3E6}
 section.light{background:#F4F1E8;color:#34405A}
 section h1,section h2,section h3{font-family:'Space Grotesk','Inter',Arial,sans-serif;margin:0;font-weight:700}
@@ -480,7 +480,7 @@ section.closing h1{font-size:104px}
 
 </section>
 </div>
-<div id="bar"><button id="p">&larr; Previous</button><span id="c"></span><button id="n">Next &rarr;</button></div>
+<div id="bar"><button id="p" aria-label="Previous slide">&larr;</button><span id="c"></span><button id="n" aria-label="Next slide">&rarr;</button></div>
 <script>
 var s=[].slice.call(document.querySelectorAll('#stage section')),i=0,st=document.getElementById('stage');
 function fit(){var k=Math.min(innerWidth/1920,(innerHeight-44)/1080);st.style.transform='scale('+k+')';st.style.left=((innerWidth-1920*k)/2)+'px';st.style.top=((innerHeight-44-1080*k)/2)+'px'}
