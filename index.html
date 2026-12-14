@@ -18,11 +18,11 @@ section p{margin:0}
 /* eyebrow, labels */
 .eyebrow{font-size:30px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
 .dark .eyebrow{color:#D8BFD8}
-.light .eyebrow{color:#A47CBE}
+.light .eyebrow{color:#7E4EA3}
 .sub{font-size:36px;margin:14px 0 0}
 .lab{font-size:26px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:34px 0 12px}
 .dark .lab{color:#E6E6FA}
-.light .lab{color:#A47CBE}
+.light .lab{color:#7E4EA3}
 
 /* timeline strip on project slides */
 .tl{position:absolute;left:128px;top:44px;width:1664px;display:flex;gap:10px}
@@ -53,7 +53,7 @@ section p{margin:0}
 .light .statbox{background:#E6E6FA}
 .dark .statbox{background:rgba(230,230,250,.12)}
 .statbox .big{font-family:'Fraunces',Georgia,serif;font-size:76px;font-weight:700;line-height:1}
-.light .statbox .big{color:#A47CBE}
+.light .statbox .big{color:#7E4EA3}
 .dark .statbox .big{color:#D8BFD8}
 .statbox .cap{font-size:28px;line-height:1.25;margin-top:8px}
 
@@ -114,12 +114,13 @@ section p{margin:0}
 
 /* cover and closing */
 section.cover{display:flex;flex-direction:column;justify-content:center;padding-top:128px}
-section.cover h1{font-size:140px;line-height:1}
+section.cover h1{font-size:190px;line-height:.98;letter-spacing:-.02em}
 .lead{font-size:46px;line-height:1.25;max-width:1400px;margin-top:30px}
 .contact{position:absolute;left:128px;bottom:64px;width:1664px;font-size:28px;display:flex;justify-content:space-between}
-.hero-chips{margin-top:48px}
+.hero-chips{margin-top:48px;gap:10px}
+.hero-chips .chip{font-size:26px;padding:8px 17px}
 section.closing h1{font-size:104px}
-.card .cb b{color:#A47CBE}
+.card .cb b{color:#7E4EA3}
 .dark .card .cb b{color:#D8BFD8}
 .linkcard{padding:30px 36px;border-radius:22px;border:2px solid rgba(216,191,216,.35);background:rgba(230,230,250,.12)}
 .linkcard p{font-size:28px;line-height:1.35;margin:0 0 10px}
@@ -141,7 +142,7 @@ section.closing h1{font-size:104px}
 /* atmosphere: ornaments behind the content, and a staggered entrance */
 section{isolation:isolate}
 section.dark::before{content:'';position:absolute;z-index:-1;right:-240px;top:-240px;width:780px;height:780px;border-radius:50%;border:2px solid rgba(216,191,216,.2);box-shadow:0 0 0 72px rgba(216,191,216,.05),0 0 0 144px rgba(216,191,216,.04);pointer-events:none}
-section.light::before{content:'';position:absolute;z-index:-1;right:70px;top:104px;width:300px;height:150px;background-image:radial-gradient(rgba(164,124,190,.38) 3px,transparent 3.5px);background-size:30px 30px;pointer-events:none}
+section.light::before{content:'';position:absolute;z-index:-1;right:-260px;top:-260px;width:760px;height:760px;border-radius:50%;border:2px solid rgba(164,124,190,.22);box-shadow:0 0 0 70px rgba(164,124,190,.06),0 0 0 140px rgba(164,124,190,.04);pointer-events:none}
 @keyframes rise{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
 section > *{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
 section > *:nth-child(2){animation-delay:.08s}
